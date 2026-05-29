@@ -1,0 +1,26 @@
+body{
+font-family:Arial, sans-serif;
+}
+
+.form{
+width:300px;
+margin:auto;
+}
+
+a{
+text-decoration:none;
+color:blue;
+}
+
+input[type=text],
+input[type=email],
+input[type=password]{
+width:200px;
+padding:10px;
+margin-top:10px;
+}
+
+input[type=submit]{
+padding:10px;
+margin-top:10px;
+}
